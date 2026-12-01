@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c0517">
+<title>Our Little Universe – 01 December 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;1,500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky"></canvas>
+
+<section id="welcome" class="play">
+  <div class="wl">
+    <p style="--i:0" class="eyebrow">✦ a tiny universe, just ours ✦</p>
+    <h1 style="--i:1">Our Little Universe</h1>
+    <p style="--i:2" class="date">01 December 2026</p>
+    <p style="--i:3" class="tagline">A day we’ll always remember ♡</p>
+    <button style="--i:4" id="enter" class="enter">Enter Our Memory</button>
+  </div>
+</section>
+
+<div class="tools">
+  <button id="bSparkle" title="Toggle sparkles" aria-label="Toggle sparkles">✨</button>
+  <button id="bMusic" title="Play or pause music" aria-label="Music">🎵</button>
+  <button id="bReplay" title="Replay welcome" aria-label="Replay welcome">↻</button>
+</div>
+
+<main id="app">
+  <section id="story">
+    <h2>Today’s Story</h2>
+    <p class="sub">01 December 2026 · tap a memory to open it</p>
+    <ol id="timeline" class="timeline"></ol>
+  </section>
+
+  <section id="gifts">
+    <h2>Our Gifts</h2>
+    <p class="sub">A little scrapbook of what we gave each other</p>
+    <div id="giftGrid" class="gifts"></div>
+  </section>
+
+  <section id="moment">
+    <h2>Little Gifts, Big Memories ♡</h2>
+    <div class="glass moment">
+      <button id="hanky" class="hanky" aria-label="The handkerchief with a handmade I and heart"><span>I ♥</span></button>
+      <p>Nazmeen drew an “I” and a heart on the handkerchief with her own hands. A tiny drawing, and one of the most special parts of the day.</p>
+      <small>tap the handkerchief</small>
+    </div>
+  </section>
+
+  <section id="photos">
+    <h2>Our Photos</h2>
+    <p class="sub">Add photos whenever you like. They stay saved on this device.</p>
+    <div class="row">
+      <button class="btn" id="addPhotos">＋ Add photos</button>
+      <input type="file" id="photoIn" accept="image/*" multiple hidden>
+    </div>
+    <p id="empty" class="sub">No photos yet. Add your first one ♡</p>
+    <div id="grid" class="grid"></div>
+    <div class="glass music">
+      <h3>Our Song</h3>
+      <p id="songName" class="sub">No song added yet. Music never autoplays.</p>
+      <div class="row">
+        <button class="btn" id="pickSong">Choose audio file</button>
+        <button class="btn ghost" id="playSong">Play</button>
+        <button class="btn ghost" id="rmSong">Remove</button>
+        <input type="file" id="audioIn" accept="audio/*" hidden>
+      </div>
+    </div>
+  </section>
+
+  <section id="end" class="end">
+    <p class="quote">Not everything went according to plan, but every little moment became a memory.</p>
+    <p class="date">01 December 2026 – Our Little Memory ♡</p>
+    <button class="btn" id="replay2">↻ Replay the welcome</button>
+  </section>
+</main>
+
+<nav id="nav">
+  <a href="#story"><i>📖</i>Story</a>
+  <a href="#gifts"><i>🎁</i>Gifts</a>
+  <a href="#moment"><i>💜</i>Moment</a>
+  <a href="#photos"><i>📷</i>Photos</a>
+  <a href="#end"><i>✨</i>End</a>
+</nav>
+
+<div id="lb" hidden><img alt=""></div>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
